@@ -1,0 +1,28 @@
+generators:
+  wegiel:
+    name: "&8Węgiel"
+    block: COAL_ORE
+    placeholder: BEDROCK
+    drop: COAL
+    amount: 1
+    respawn: 5
+    price: 2.0
+    sellable: true
+  zelazo:
+    name: "&7Żelazo"
+    block: IRON_ORE
+    placeholder: BEDROCK
+    drop: IRON_INGOT
+    amount: 1
+    respawn: 8
+    price: 5.0
+    sellable: true
+  diament:
+    name: "&bDiament"
+    block: DIAMOND_ORE
+    placeholder: BEDROCK
+    drop: DIAMOND
+    amount: 1
+    respawn: 15
+    price: 25.0
+    sellable: true

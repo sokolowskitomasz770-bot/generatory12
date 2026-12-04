@@ -1,0 +1,16 @@
+name: SkyGeneratory
+version: 1.0
+main: pl.generatory.GeneratoryPlugin
+api-version: 1.16
+softdepend: [Vault]
+commands:
+  ageneratory:
+    description: Panel administratora generatorów
+    aliases: [ag]
+    permission: generatory.admin
+  ustawienia:
+    description: Ustawienia generatorów gracza
+permissions:
+  generatory.admin:
+    description: Zarządzanie generatorami
+    default: op
